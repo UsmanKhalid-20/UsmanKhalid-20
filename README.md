@@ -1,4 +1,7 @@
 ## Hi there 👋
+🔭 I’m currently working on ... Sharding and caches
+🌱 I’m currently learning ... GO
+⚡ Fun fact: ... I got a cat who likes to judge me on my code
 
 <!--
 **UsmanKhalid-20/UsmanKhalid-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
